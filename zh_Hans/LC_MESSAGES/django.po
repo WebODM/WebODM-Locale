@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 17:47+0000\n"
+"POT-Creation-Date: 2026-12-02 04:34+0000\n"
 "PO-Revision-Date: 2026-04-29 07:09+0000\n"
 "Last-Translator: NtskwK <natsukawa247@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
@@ -149,20 +149,20 @@ msgstr "无法加载插件：%(message)s"
 msgid "You need to upload a zip file"
 msgstr "你需要上传一个zip文件"
 
-#: app/admin.py:407
+#: app/admin.py:408
 msgid "Disable"
 msgstr "禁用"
 
-#: app/admin.py:410
+#: app/admin.py:411
 msgid "Enable"
 msgstr "启用"
 
-#: app/admin.py:412
+#: app/admin.py:413
 #, python-format
 msgid "Are you sure you want to delete %(plugin)s?"
 msgstr "确定要删除 %(plugin)s 吗？"
 
-#: app/admin.py:415
+#: app/admin.py:417
 msgid "Actions"
 msgstr "动作"
 
@@ -366,8 +366,8 @@ msgstr "刷新已过期。"
 msgid "No files uploaded"
 msgstr "没有文件可上传"
 
-#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:829
-#: app/api/tasks.py:917 app/api/tasks.py:920 app/api/tasks.py:979
+#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:884
+#: app/api/tasks.py:972 app/api/tasks.py:975 app/api/tasks.py:1034
 msgid "Invalid uuid"
 msgstr "无效的uuid"
 
@@ -469,13 +469,13 @@ msgstr "必须上传单个文件"
 msgid "Invalid filename"
 msgstr "无效的文件名"
 
-#: app/api/splats.py:86 app/api/tasks.py:941
+#: app/api/splats.py:86 app/api/tasks.py:996
 msgid "Invalid file type"
 msgstr "无效的文件类型"
 
 #: app/api/splats.py:170 app/api/tasks.py:602 app/api/tasks.py:606
-#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:782
-#: app/api/tasks.py:1112
+#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:764
+#: app/api/tasks.py:781 app/api/tasks.py:837 app/api/tasks.py:1167
 msgid "Asset does not exist"
 msgstr "资源不存在"
 
@@ -499,48 +499,56 @@ msgstr "无法创建任务，对齐任务无效"
 msgid "Cannot create task, you need at least 2 images"
 msgstr "无法创建任务，您至少需要2个图像"
 
-#: app/api/tasks.py:800 app/api/tasks.py:1024
+#: app/api/tasks.py:789
+msgid "Task is missing a textured model"
+msgstr "任务缺少纹理模型"
+
+#: app/api/tasks.py:809
+msgid "Cannot start the build"
+msgstr "无法开始构建"
+
+#: app/api/tasks.py:855 app/api/tasks.py:1079
 msgid "Imported Task"
 msgstr "导入的任务"
 
-#: app/api/tasks.py:804 app/api/tasks.py:933
+#: app/api/tasks.py:859 app/api/tasks.py:988
 msgid "Cannot create task, you need to upload 1 file"
 msgstr "无法创建任务，你需要上传1个文件"
 
-#: app/api/tasks.py:808
+#: app/api/tasks.py:863
 msgid "Cannot create task, either specify a URL or upload 1 file."
 msgstr "无法创建任务，请指定 URL 或上载1个文件。"
 
-#: app/api/tasks.py:810
+#: app/api/tasks.py:865
 #, python-format
 msgid "Invalid URL. Did you mean %(hint)s ?"
 msgstr "无效的URL。你指的是 %(hint)s 吗？"
 
-#: app/api/tasks.py:952
+#: app/api/tasks.py:1007
 msgid "Invalid file type (extension mismatch)"
 msgstr "无效的文件类型 （扩展名不匹配）"
 
-#: app/api/tasks.py:976
+#: app/api/tasks.py:1031
 msgid "Some parameters are not integers"
 msgstr "有些参数不是int类型"
 
-#: app/api/tasks.py:1037 app/api/tasks.py:1042
+#: app/api/tasks.py:1092 app/api/tasks.py:1097
 msgid "GeoTIFF must have a valid CRS"
 msgstr "GeoTIFF必须具有有效的坐标参考系（CRS）"
 
-#: app/api/tasks.py:1044
+#: app/api/tasks.py:1099
 msgid "Elevation model must have at most 2 band"
 msgstr "高程模型最多只能有2个波段（band）"
 
-#: app/api/tasks.py:1050
+#: app/api/tasks.py:1105
 msgid "Point cloud must be a valid LAZ/LAS file"
 msgstr "点云必须是一个有效的LAZ/LAS文件"
 
-#: app/api/tasks.py:1056
+#: app/api/tasks.py:1111
 msgid "Textured model must be a valid GLB file"
 msgstr "纹理模型必须是有效的GLB文件"
 
-#: app/api/tasks.py:1060
+#: app/api/tasks.py:1115
 msgid "No assets uploaded"
 msgstr "没有上传资产"
 
@@ -1808,7 +1816,7 @@ msgid ""
 "georeferencing accuracy"
 msgstr "%(link_start)sGCP文件%(link_end)s是任意的，但是可以提高参考的精度"
 
-#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:151
+#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:160
 #: app/views/dev.py:78
 msgid "Developer Tools"
 msgstr "开发工具"
@@ -1891,7 +1899,7 @@ msgstr "组"
 msgid "Brand"
 msgstr "商标"
 
-#: app/templates/app/logged_in_base.html:155 app/views/app.py:138
+#: app/templates/app/logged_in_base.html:164 app/views/app.py:138
 msgid "About"
 msgstr "关于"
 
@@ -2100,9 +2108,10 @@ msgstr "无法创建用户。已存在使用相同邮箱的用户。"
 msgid "This account is disabled. Please contact an administrator."
 msgstr "该帐户已禁用。请联系管理员。"
 
-#: coreplugins/annotate/api.py:61 coreplugins/annotate/api.py:101
-#: coreplugins/annotate/dist/annotate/api.py:61
-#: coreplugins/annotate/dist/annotate/api.py:101 coreplugins/measure/api.py:21
+#: coreplugins/annotate/api.py:62 coreplugins/annotate/api.py:102
+#: coreplugins/annotate/api.py:138 coreplugins/annotate/dist/annotate/api.py:62
+#: coreplugins/annotate/dist/annotate/api.py:102
+#: coreplugins/annotate/dist/annotate/api.py:138 coreplugins/measure/api.py:21
 msgid ""
 "No surface model available. From the Dashboard, select this task, press "
 "Edit, from the options make sure to check \"dsm\", then press Restart --> "
@@ -2111,9 +2120,10 @@ msgstr ""
 "没有可用的曲面模型。从仪表板中选择此任务，按Edit，从选项中确保选中“dsm”，然后"
 "按Restart-->From DEM。"
 
-#: coreplugins/annotate/api.py:64 coreplugins/annotate/api.py:104
-#: coreplugins/annotate/dist/annotate/api.py:64
-#: coreplugins/annotate/dist/annotate/api.py:104
+#: coreplugins/annotate/api.py:65 coreplugins/annotate/api.py:105
+#: coreplugins/annotate/api.py:141 coreplugins/annotate/dist/annotate/api.py:65
+#: coreplugins/annotate/dist/annotate/api.py:105
+#: coreplugins/annotate/dist/annotate/api.py:141
 msgid ""
 "No terrain model available. From the Dashboard, select this task, press "
 "Edit, from the options make sure to check \"dtm\", then press Restart --> "
@@ -2122,24 +2132,26 @@ msgstr ""
 "没有可用的地形模型。请在任务列表中选择此任务，点击编辑，在选项中确保勾选 "
 "\"dtm\"，然后点击重启 --> 从 DEM 开始。"
 
-#: coreplugins/annotate/api.py:66 coreplugins/annotate/api.py:106
-#: coreplugins/annotate/dist/annotate/api.py:66
-#: coreplugins/annotate/dist/annotate/api.py:106
+#: coreplugins/annotate/api.py:67 coreplugins/annotate/api.py:107
+#: coreplugins/annotate/api.py:143 coreplugins/annotate/dist/annotate/api.py:67
+#: coreplugins/annotate/dist/annotate/api.py:107
+#: coreplugins/annotate/dist/annotate/api.py:143
 msgid "Invalid surface model"
 msgstr "无效的地表模型"
 
-#: coreplugins/annotate/api.py:111
-#: coreplugins/annotate/dist/annotate/api.py:111
+#: coreplugins/annotate/api.py:112 coreplugins/annotate/api.py:148
+#: coreplugins/annotate/dist/annotate/api.py:112
+#: coreplugins/annotate/dist/annotate/api.py:148
 msgid "Invalid line"
 msgstr "无效的线"
 
-#: coreplugins/annotate/api.py:128
-#: coreplugins/annotate/dist/annotate/api.py:128
+#: coreplugins/annotate/api.py:165
+#: coreplugins/annotate/dist/annotate/api.py:165
 msgid "A digital surface model is required to compute elevation values."
 msgstr "需要DSM来计算高程。"
 
-#: coreplugins/annotate/api.py:162
-#: coreplugins/annotate/dist/annotate/api.py:162
+#: coreplugins/annotate/api.py:199
+#: coreplugins/annotate/dist/annotate/api.py:199
 msgid "An orthophoto is required to compute temperature values."
 msgstr "计算温度值需要提供正射影像。"
 

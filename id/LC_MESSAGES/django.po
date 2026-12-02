@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 17:47+0000\n"
+"POT-Creation-Date: 2026-12-02 04:34+0000\n"
 "PO-Revision-Date: 2026-05-04 03:09+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/webodm/webodm/"
@@ -156,20 +156,20 @@ msgstr "Tidak dapat memuat plugin: %(message)s"
 msgid "You need to upload a zip file"
 msgstr "Anda perlu mengunggah file zip"
 
-#: app/admin.py:407
+#: app/admin.py:408
 msgid "Disable"
 msgstr "Nonaktifkan"
 
-#: app/admin.py:410
+#: app/admin.py:411
 msgid "Enable"
 msgstr "Aktifkan"
 
-#: app/admin.py:412
+#: app/admin.py:413
 #, python-format
 msgid "Are you sure you want to delete %(plugin)s?"
 msgstr ""
 
-#: app/admin.py:415
+#: app/admin.py:417
 msgid "Actions"
 msgstr "Tindakan"
 
@@ -413,8 +413,8 @@ msgstr ""
 msgid "No files uploaded"
 msgstr "Tidak ada file yang diunggah"
 
-#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:829
-#: app/api/tasks.py:917 app/api/tasks.py:920 app/api/tasks.py:979
+#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:884
+#: app/api/tasks.py:972 app/api/tasks.py:975 app/api/tasks.py:1034
 msgid "Invalid uuid"
 msgstr "UUID tidak valid"
 
@@ -530,13 +530,13 @@ msgstr "Tidak ada file yang diunggah"
 msgid "Invalid filename"
 msgstr "Jenis file tidak valid"
 
-#: app/api/splats.py:86 app/api/tasks.py:941
+#: app/api/splats.py:86 app/api/tasks.py:996
 msgid "Invalid file type"
 msgstr "Jenis file tidak valid"
 
 #: app/api/splats.py:170 app/api/tasks.py:602 app/api/tasks.py:606
-#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:782
-#: app/api/tasks.py:1112
+#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:764
+#: app/api/tasks.py:781 app/api/tasks.py:837 app/api/tasks.py:1167
 msgid "Asset does not exist"
 msgstr "Aset tidak ada"
 
@@ -562,48 +562,56 @@ msgstr "Tidak dapat membuat tugas, tugas penyelarasan tidak valid"
 msgid "Cannot create task, you need at least 2 images"
 msgstr "Tidak dapat membuat tugas, Anda memerlukan setidaknya 2 gambar"
 
-#: app/api/tasks.py:800 app/api/tasks.py:1024
+#: app/api/tasks.py:789
+msgid "Task is missing a textured model"
+msgstr ""
+
+#: app/api/tasks.py:809
+msgid "Cannot start the build"
+msgstr ""
+
+#: app/api/tasks.py:855 app/api/tasks.py:1079
 msgid "Imported Task"
 msgstr "Tugas yang Diimpor"
 
-#: app/api/tasks.py:804 app/api/tasks.py:933
+#: app/api/tasks.py:859 app/api/tasks.py:988
 msgid "Cannot create task, you need to upload 1 file"
 msgstr "Tidak dapat membuat tugas, Anda perlu mengunggah 1 file"
 
-#: app/api/tasks.py:808
+#: app/api/tasks.py:863
 msgid "Cannot create task, either specify a URL or upload 1 file."
 msgstr "Tidak dapat membuat tugas, tentukan URL atau unggah 1 file."
 
-#: app/api/tasks.py:810
+#: app/api/tasks.py:865
 #, python-format
 msgid "Invalid URL. Did you mean %(hint)s ?"
 msgstr "URL tidak valid. Apakah maksud Anda %(hint)s?"
 
-#: app/api/tasks.py:952
+#: app/api/tasks.py:1007
 msgid "Invalid file type (extension mismatch)"
 msgstr "Jenis file tidak valid (ketidakcocokan ekstensi)"
 
-#: app/api/tasks.py:976
+#: app/api/tasks.py:1031
 msgid "Some parameters are not integers"
 msgstr "Beberapa parameter bukan bilangan bulat"
 
-#: app/api/tasks.py:1037 app/api/tasks.py:1042
+#: app/api/tasks.py:1092 app/api/tasks.py:1097
 msgid "GeoTIFF must have a valid CRS"
 msgstr "GeoTIFF harus memiliki CRS yang valid"
 
-#: app/api/tasks.py:1044
+#: app/api/tasks.py:1099
 msgid "Elevation model must have at most 2 band"
 msgstr "Model elevasi paling banyak harus memiliki 2 band"
 
-#: app/api/tasks.py:1050
+#: app/api/tasks.py:1105
 msgid "Point cloud must be a valid LAZ/LAS file"
 msgstr "Point cloud harus berupa file LAZ/LAS yang valid"
 
-#: app/api/tasks.py:1056
+#: app/api/tasks.py:1111
 msgid "Textured model must be a valid GLB file"
 msgstr "Model bertekstur harus berupa file GLB yang valid"
 
-#: app/api/tasks.py:1060
+#: app/api/tasks.py:1115
 msgid "No assets uploaded"
 msgstr "Tidak ada aset yang diunggah"
 
@@ -1973,7 +1981,7 @@ msgstr ""
 "%(link_start)sFile GCP%(link_end)s bersifat opsional, tetapi dapat "
 "meningkatkan akurasi georeferensi"
 
-#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:151
+#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:160
 #: app/views/dev.py:78
 msgid "Developer Tools"
 msgstr "Alat Pengembang"
@@ -2057,7 +2065,7 @@ msgstr "Grup"
 msgid "Brand"
 msgstr "Merek"
 
-#: app/templates/app/logged_in_base.html:155 app/views/app.py:138
+#: app/templates/app/logged_in_base.html:164 app/views/app.py:138
 msgid "About"
 msgstr "Tentang"
 
@@ -2272,9 +2280,10 @@ msgstr ""
 msgid "This account is disabled. Please contact an administrator."
 msgstr "Akun ini dinonaktifkan. Harap hubungi administrator."
 
-#: coreplugins/annotate/api.py:61 coreplugins/annotate/api.py:101
-#: coreplugins/annotate/dist/annotate/api.py:61
-#: coreplugins/annotate/dist/annotate/api.py:101 coreplugins/measure/api.py:21
+#: coreplugins/annotate/api.py:62 coreplugins/annotate/api.py:102
+#: coreplugins/annotate/api.py:138 coreplugins/annotate/dist/annotate/api.py:62
+#: coreplugins/annotate/dist/annotate/api.py:102
+#: coreplugins/annotate/dist/annotate/api.py:138 coreplugins/measure/api.py:21
 msgid ""
 "No surface model available. From the Dashboard, select this task, press "
 "Edit, from the options make sure to check \"dsm\", then press Restart --> "
@@ -2284,9 +2293,10 @@ msgstr ""
 "tekan Edit, dari opsi pastikan mencentang \"dsm\", lalu tekan Restart --> "
 "From DEM."
 
-#: coreplugins/annotate/api.py:64 coreplugins/annotate/api.py:104
-#: coreplugins/annotate/dist/annotate/api.py:64
-#: coreplugins/annotate/dist/annotate/api.py:104
+#: coreplugins/annotate/api.py:65 coreplugins/annotate/api.py:105
+#: coreplugins/annotate/api.py:141 coreplugins/annotate/dist/annotate/api.py:65
+#: coreplugins/annotate/dist/annotate/api.py:105
+#: coreplugins/annotate/dist/annotate/api.py:141
 #, fuzzy
 #| msgid ""
 #| "No surface model available. From the Dashboard, select this task, press "
@@ -2301,28 +2311,30 @@ msgstr ""
 "tekan Edit, dari opsi pastikan mencentang \"dsm\", lalu tekan Restart --> "
 "From DEM."
 
-#: coreplugins/annotate/api.py:66 coreplugins/annotate/api.py:106
-#: coreplugins/annotate/dist/annotate/api.py:66
-#: coreplugins/annotate/dist/annotate/api.py:106
+#: coreplugins/annotate/api.py:67 coreplugins/annotate/api.py:107
+#: coreplugins/annotate/api.py:143 coreplugins/annotate/dist/annotate/api.py:67
+#: coreplugins/annotate/dist/annotate/api.py:107
+#: coreplugins/annotate/dist/annotate/api.py:143
 #, fuzzy
 #| msgid "Invalid file type"
 msgid "Invalid surface model"
 msgstr "Jenis file tidak valid"
 
-#: coreplugins/annotate/api.py:111
-#: coreplugins/annotate/dist/annotate/api.py:111
+#: coreplugins/annotate/api.py:112 coreplugins/annotate/api.py:148
+#: coreplugins/annotate/dist/annotate/api.py:112
+#: coreplugins/annotate/dist/annotate/api.py:148
 #, fuzzy
 #| msgid "Invalid file type"
 msgid "Invalid line"
 msgstr "Jenis file tidak valid"
 
-#: coreplugins/annotate/api.py:128
-#: coreplugins/annotate/dist/annotate/api.py:128
+#: coreplugins/annotate/api.py:165
+#: coreplugins/annotate/dist/annotate/api.py:165
 msgid "A digital surface model is required to compute elevation values."
 msgstr "Model permukaan digital diperlukan untuk menghitung nilai elevasi."
 
-#: coreplugins/annotate/api.py:162
-#: coreplugins/annotate/dist/annotate/api.py:162
+#: coreplugins/annotate/api.py:199
+#: coreplugins/annotate/dist/annotate/api.py:199
 msgid "An orthophoto is required to compute temperature values."
 msgstr "Orthophoto diperlukan untuk menghitung nilai suhu."
 

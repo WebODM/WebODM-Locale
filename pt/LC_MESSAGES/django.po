@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 17:47+0000\n"
+"POT-Creation-Date: 2026-12-02 04:34+0000\n"
 "PO-Revision-Date: 2026-07-03 20:01+0000\n"
 "Last-Translator: ssantos <ssantos@web.de>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/webodm/webodm/"
@@ -159,20 +159,20 @@ msgstr "Não foi possível carregar plugin: %(message)s"
 msgid "You need to upload a zip file"
 msgstr "Deve enviar um ficheiro zip"
 
-#: app/admin.py:407
+#: app/admin.py:408
 msgid "Disable"
 msgstr "Desativar"
 
-#: app/admin.py:410
+#: app/admin.py:411
 msgid "Enable"
 msgstr "Ativar"
 
-#: app/admin.py:412
+#: app/admin.py:413
 #, python-format
 msgid "Are you sure you want to delete %(plugin)s?"
 msgstr "Tem certeza de que deseja excluir %(plugin)s?"
 
-#: app/admin.py:415
+#: app/admin.py:417
 msgid "Actions"
 msgstr "Ações"
 
@@ -412,8 +412,8 @@ msgstr "A atualização expirou."
 msgid "No files uploaded"
 msgstr "Nenhum ficheiro enviado"
 
-#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:829
-#: app/api/tasks.py:917 app/api/tasks.py:920 app/api/tasks.py:979
+#: app/api/media.py:89 app/api/tasks.py:350 app/api/tasks.py:884
+#: app/api/tasks.py:972 app/api/tasks.py:975 app/api/tasks.py:1034
 msgid "Invalid uuid"
 msgstr "UUID inválido"
 
@@ -517,13 +517,13 @@ msgstr "Deve ser enviado um único ficheiro"
 msgid "Invalid filename"
 msgstr "Nome de ficheiro inválido"
 
-#: app/api/splats.py:86 app/api/tasks.py:941
+#: app/api/splats.py:86 app/api/tasks.py:996
 msgid "Invalid file type"
 msgstr "Tipo do ficheiro inválido"
 
 #: app/api/splats.py:170 app/api/tasks.py:602 app/api/tasks.py:606
-#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:782
-#: app/api/tasks.py:1112
+#: app/api/tasks.py:746 app/api/tasks.py:749 app/api/tasks.py:764
+#: app/api/tasks.py:781 app/api/tasks.py:837 app/api/tasks.py:1167
 msgid "Asset does not exist"
 msgstr "Recurso não existe"
 
@@ -547,49 +547,57 @@ msgstr "Não é possível criar a tarefa. Tarefa de alinhamento não é válida"
 msgid "Cannot create task, you need at least 2 images"
 msgstr "Não é possível criar tarefa, precisa de ao menos 2 imagens"
 
-#: app/api/tasks.py:800 app/api/tasks.py:1024
+#: app/api/tasks.py:789
+msgid "Task is missing a textured model"
+msgstr "A tarefa não tem um modelo texturizado"
+
+#: app/api/tasks.py:809
+msgid "Cannot start the build"
+msgstr "Não é possível iniciar a compilação"
+
+#: app/api/tasks.py:855 app/api/tasks.py:1079
 msgid "Imported Task"
 msgstr "Tarefa importada"
 
-#: app/api/tasks.py:804 app/api/tasks.py:933
+#: app/api/tasks.py:859 app/api/tasks.py:988
 msgid "Cannot create task, you need to upload 1 file"
 msgstr "Não é possível criar tarefa, precisa enviar 1 ficheiro"
 
-#: app/api/tasks.py:808
+#: app/api/tasks.py:863
 msgid "Cannot create task, either specify a URL or upload 1 file."
 msgstr ""
 "Não é possível criar uma tarefa, ou especifique a URL ou carregue 1 ficheiro."
 
-#: app/api/tasks.py:810
+#: app/api/tasks.py:865
 #, python-format
 msgid "Invalid URL. Did you mean %(hint)s ?"
 msgstr "URL inválido. Quis dizer %(hint)s ?"
 
-#: app/api/tasks.py:952
+#: app/api/tasks.py:1007
 msgid "Invalid file type (extension mismatch)"
 msgstr "Tipo do ficheiro inválido (extensão incompatível)"
 
-#: app/api/tasks.py:976
+#: app/api/tasks.py:1031
 msgid "Some parameters are not integers"
 msgstr "Alguns parâmetros não são inteiros"
 
-#: app/api/tasks.py:1037 app/api/tasks.py:1042
+#: app/api/tasks.py:1092 app/api/tasks.py:1097
 msgid "GeoTIFF must have a valid CRS"
 msgstr "GeoTIFF deve ter um CRS válido"
 
-#: app/api/tasks.py:1044
+#: app/api/tasks.py:1099
 msgid "Elevation model must have at most 2 band"
 msgstr "O modelo de elevação deve ter no máximo 2 bandas"
 
-#: app/api/tasks.py:1050
+#: app/api/tasks.py:1105
 msgid "Point cloud must be a valid LAZ/LAS file"
 msgstr "A nuvem de pontos deve ser um ficheiro LAZ/LAS válido"
 
-#: app/api/tasks.py:1056
+#: app/api/tasks.py:1111
 msgid "Textured model must be a valid GLB file"
 msgstr "O modelo texturizado deve ser um ficheiro GLB válido"
 
-#: app/api/tasks.py:1060
+#: app/api/tasks.py:1115
 msgid "No assets uploaded"
 msgstr "Nenhuns ativos enviados"
 
@@ -1915,7 +1923,7 @@ msgstr ""
 "Um ficheiro %(link_start)s de GCPs %(link_end)s é opcional, mas pode "
 "aumentar a precisão do georreferenciamento"
 
-#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:151
+#: app/templates/app/dev_tools.html:6 app/templates/app/logged_in_base.html:160
 #: app/views/dev.py:78
 msgid "Developer Tools"
 msgstr "Ferramentas de Desenvolvimento"
@@ -1998,7 +2006,7 @@ msgstr "Grupos"
 msgid "Brand"
 msgstr "Marca"
 
-#: app/templates/app/logged_in_base.html:155 app/views/app.py:138
+#: app/templates/app/logged_in_base.html:164 app/views/app.py:138
 msgid "About"
 msgstr "Sobre"
 
@@ -2218,9 +2226,10 @@ msgid "This account is disabled. Please contact an administrator."
 msgstr ""
 "Esta conta está desativada. Por favor, entre em contacto com o administrador."
 
-#: coreplugins/annotate/api.py:61 coreplugins/annotate/api.py:101
-#: coreplugins/annotate/dist/annotate/api.py:61
-#: coreplugins/annotate/dist/annotate/api.py:101 coreplugins/measure/api.py:21
+#: coreplugins/annotate/api.py:62 coreplugins/annotate/api.py:102
+#: coreplugins/annotate/api.py:138 coreplugins/annotate/dist/annotate/api.py:62
+#: coreplugins/annotate/dist/annotate/api.py:102
+#: coreplugins/annotate/dist/annotate/api.py:138 coreplugins/measure/api.py:21
 msgid ""
 "No surface model available. From the Dashboard, select this task, press "
 "Edit, from the options make sure to check \"dsm\", then press Restart --> "
@@ -2230,9 +2239,10 @@ msgstr ""
 "esta tarefa, pressione Editar, nas opções certifique-se de marcar \"dsm\" e "
 "pressione reiniciar --> do MDE."
 
-#: coreplugins/annotate/api.py:64 coreplugins/annotate/api.py:104
-#: coreplugins/annotate/dist/annotate/api.py:64
-#: coreplugins/annotate/dist/annotate/api.py:104
+#: coreplugins/annotate/api.py:65 coreplugins/annotate/api.py:105
+#: coreplugins/annotate/api.py:141 coreplugins/annotate/dist/annotate/api.py:65
+#: coreplugins/annotate/dist/annotate/api.py:105
+#: coreplugins/annotate/dist/annotate/api.py:141
 msgid ""
 "No terrain model available. From the Dashboard, select this task, press "
 "Edit, from the options make sure to check \"dtm\", then press Restart --> "
@@ -2242,26 +2252,28 @@ msgstr ""
 "clique em Editar, nas opções certifique-se de que marca \"dtm\" e depois "
 "clique em Reiniciar --> A partir do MDE."
 
-#: coreplugins/annotate/api.py:66 coreplugins/annotate/api.py:106
-#: coreplugins/annotate/dist/annotate/api.py:66
-#: coreplugins/annotate/dist/annotate/api.py:106
+#: coreplugins/annotate/api.py:67 coreplugins/annotate/api.py:107
+#: coreplugins/annotate/api.py:143 coreplugins/annotate/dist/annotate/api.py:67
+#: coreplugins/annotate/dist/annotate/api.py:107
+#: coreplugins/annotate/dist/annotate/api.py:143
 msgid "Invalid surface model"
 msgstr "Modelo de superfície inválido"
 
-#: coreplugins/annotate/api.py:111
-#: coreplugins/annotate/dist/annotate/api.py:111
+#: coreplugins/annotate/api.py:112 coreplugins/annotate/api.py:148
+#: coreplugins/annotate/dist/annotate/api.py:112
+#: coreplugins/annotate/dist/annotate/api.py:148
 msgid "Invalid line"
 msgstr "Linha inválida"
 
-#: coreplugins/annotate/api.py:128
-#: coreplugins/annotate/dist/annotate/api.py:128
+#: coreplugins/annotate/api.py:165
+#: coreplugins/annotate/dist/annotate/api.py:165
 msgid "A digital surface model is required to compute elevation values."
 msgstr ""
 "É necessário um modelo digital de superfície para calcular os valores de "
 "elevação."
 
-#: coreplugins/annotate/api.py:162
-#: coreplugins/annotate/dist/annotate/api.py:162
+#: coreplugins/annotate/api.py:199
+#: coreplugins/annotate/dist/annotate/api.py:199
 msgid "An orthophoto is required to compute temperature values."
 msgstr "É necessária uma ortofoto para calcular os valores de temperatura."
 
